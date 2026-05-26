@@ -1,0 +1,43 @@
+{
+  "name": "@kimari-ai/cli",
+  "version": "0.1.87",
+  "description": "Kimari CLI — Command-line interface for Kimari Local AI, the LLM inference gateway for consumer GPUs",
+  "type": "module",
+  "bin": {
+    "kimari": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "kimari",
+    "llm",
+    "local-ai",
+    "llama.cpp",
+    "inference",
+    "gpu",
+    "cli",
+    "ai-gateway",
+    "consumer-gpu",
+    "openclaw"
+  ],
+  "author": "kimari-ai",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smouj/kimari-local-ai.git"
+  },
+  "homepage": "https://github.com/smouj/kimari-local-ai#readme",
+  "bugs": {
+    "url": "https://github.com/smouj/kimari-local-ai/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
